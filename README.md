@@ -30,6 +30,12 @@ Software Engineering student at UniCEUB, based in Brasília.
 </div>
 
 <br/>
+## leetcode
+ 
+<div align="center">
+<img src="https://leetcard.jacoblin.cool/ggramosa?ext=activity&theme=light" />
+</div>
+<br/>
 
 
 ## stats
